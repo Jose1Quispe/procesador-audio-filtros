@@ -1,0 +1,7 @@
+numpy
+scipy
+matplotlib
+pydub
+audioop-lts; python_version >= "3.13"
+sounddevice
+pillow
